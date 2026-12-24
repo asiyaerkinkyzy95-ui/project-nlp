@@ -1,0 +1,14 @@
+transformers==4.57.1
+datasets>=3.6,<5
+accelerate>=1.5,<2
+torch>=2.3
+sentencepiece
+safetensors
+scikit-learn
+scipy
+numpy
+pandas
+matplotlib
+seaborn
+tqdm
+joblib

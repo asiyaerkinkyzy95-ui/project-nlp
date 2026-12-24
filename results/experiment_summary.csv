@@ -1,0 +1,6 @@
+experiment,method,xlm_training_rows,epochs,learning_rate,xlm_raw_val_f1,xlm_adjusted_val_f1,ensemble_val_f1,evidence
+E1,30k weighted CE,30000,3,2e-05,0.7779043134548895,0.782728,0.8144663301861659,validation only; screenshot
+E2,80k weighted CE,80009,2,1e-05,0.7895062859213781,0.79177212775482,0.8168365667485431,selected before test
+E3,fine blend,80009,2,1e-05,,,0.8172692378655109,post-test exploratory
+E4,80k focal loss,80009,2,1e-05,0.7879933884865072,0.7912846072613323,,post-test exploratory
+E5,four-model search (incumbent retained),80009,2,1e-05,,,0.8172692378655109,post-test exploratory; best new candidate 0.8168366

@@ -1,0 +1,238 @@
+{
+  "winner": {
+    "name": "Blend 5 calibrated",
+    "weights": {
+      "RemBERT": 0.6,
+      "XLM_weighted": 0.4
+    },
+    "bias": [
+      0.05592749312799494,
+      0.32274648574581866,
+      0.0
+    ],
+    "val_macro_f1": 0.8168365667485431
+  },
+  "recipes": [
+    {
+      "name": "RemBERT raw",
+      "weights": {
+        "RemBERT": 1.0
+      },
+      "bias": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "val_macro_f1": 0.8051227493530292
+    },
+    {
+      "name": "RemBERT calibrated",
+      "weights": {
+        "RemBERT": 1.0
+      },
+      "bias": [
+        1.0319579699206796,
+        0.896998245900583,
+        0.0
+      ],
+      "val_macro_f1": 0.8117571834528811
+    },
+    {
+      "name": "TFIDF_SVM raw",
+      "weights": {
+        "TFIDF_SVM": 1.0
+      },
+      "bias": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "val_macro_f1": 0.708097399877353
+    },
+    {
+      "name": "TFIDF_SVM calibrated",
+      "weights": {
+        "TFIDF_SVM": 1.0
+      },
+      "bias": [
+        0.372640640845582,
+        0.6546368971994401,
+        0.0
+      ],
+      "val_macro_f1": 0.7125747533078955
+    },
+    {
+      "name": "XLM_weighted raw",
+      "weights": {
+        "XLM_weighted": 1.0
+      },
+      "bias": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "val_macro_f1": 0.7895062859213781
+    },
+    {
+      "name": "XLM_weighted calibrated",
+      "weights": {
+        "XLM_weighted": 1.0
+      },
+      "bias": [
+        0.4382573359195874,
+        0.5419293839969916,
+        0.0
+      ],
+      "val_macro_f1": 0.79177212775482
+    },
+    {
+      "name": "Blend 1 raw",
+      "weights": {
+        "RemBERT": 0.6,
+        "TFIDF_SVM": 0.2,
+        "XLM_weighted": 0.2
+      },
+      "bias": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "val_macro_f1": 0.8096207823020555
+    },
+    {
+      "name": "Blend 1 calibrated",
+      "weights": {
+        "RemBERT": 0.6,
+        "TFIDF_SVM": 0.2,
+        "XLM_weighted": 0.2
+      },
+      "bias": [
+        0.5607337841443001,
+        1.0174032483232,
+        0.0
+      ],
+      "val_macro_f1": 0.8156062202474189
+    },
+    {
+      "name": "Blend 2 raw",
+      "weights": {
+        "RemBERT": 0.6,
+        "TFIDF_SVM": 0.1,
+        "XLM_weighted": 0.3
+      },
+      "bias": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "val_macro_f1": 0.808322474144894
+    },
+    {
+      "name": "Blend 2 calibrated",
+      "weights": {
+        "RemBERT": 0.6,
+        "TFIDF_SVM": 0.1,
+        "XLM_weighted": 0.3
+      },
+      "bias": [
+        0.860221064421054,
+        1.167839600735558,
+        0.0
+      ],
+      "val_macro_f1": 0.814943415753593
+    },
+    {
+      "name": "Blend 3 raw",
+      "weights": {
+        "RemBERT": 0.5,
+        "TFIDF_SVM": 0.2,
+        "XLM_weighted": 0.3
+      },
+      "bias": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "val_macro_f1": 0.8082677362243519
+    },
+    {
+      "name": "Blend 3 calibrated",
+      "weights": {
+        "RemBERT": 0.5,
+        "TFIDF_SVM": 0.2,
+        "XLM_weighted": 0.3
+      },
+      "bias": [
+        0.372640640845582,
+        0.6546368971994401,
+        0.0
+      ],
+      "val_macro_f1": 0.8131287587011681
+    },
+    {
+      "name": "Blend 4 raw",
+      "weights": {
+        "RemBERT": 0.7,
+        "XLM_weighted": 0.3
+      },
+      "bias": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "val_macro_f1": 0.8081882139804466
+    },
+    {
+      "name": "Blend 4 calibrated",
+      "weights": {
+        "RemBERT": 0.7,
+        "XLM_weighted": 0.3
+      },
+      "bias": [
+        0.8891383368278318,
+        1.2221055861332921,
+        0.0
+      ],
+      "val_macro_f1": 0.8144668924043282
+    },
+    {
+      "name": "Blend 5 raw",
+      "weights": {
+        "RemBERT": 0.6,
+        "XLM_weighted": 0.4
+      },
+      "bias": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "val_macro_f1": 0.8075357097886742
+    },
+    {
+      "name": "Blend 5 calibrated",
+      "weights": {
+        "RemBERT": 0.6,
+        "XLM_weighted": 0.4
+      },
+      "bias": [
+        0.05592749312799494,
+        0.32274648574581866,
+        0.0
+      ],
+      "val_macro_f1": 0.8168365667485431
+    }
+  ],
+  "metadata": {
+    "rembert_order": [
+      0,
+      1,
+      2
+    ],
+    "xlm_training_rows": 80009,
+    "class_weights": [
+      0.7203503614638063,
+      1.8258763620064253,
+      0.4537732765297684
+    ]
+  }
+}

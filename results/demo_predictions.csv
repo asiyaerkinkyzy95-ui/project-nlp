@@ -1,0 +1,6 @@
+review,prediction,source
+"Кино өте ұнады, актерлер керемет ойнады!",positive,executed Colab demo
+"Ужасный фильм, зря потратила время.",negative,executed Colab demo
+Фильм длится два часа и рассказывает историю одной семьи.,neutral,executed Colab demo
+"Фильм орташа, ерекше әсер қалдырмады.",negative,executed Colab demo
+"Сюжет интересный, но концовка немного разочаровала.",neutral,executed Colab demo
