@@ -4,7 +4,7 @@ Asiya Erkinkyzy · Fatima Zinel | International IT University (IITU) | NLP final
 
 This project evaluates negative, neutral and positive movie reviews in Russian, Kazakh and code-switched text. It combines a class-weighted XLM-RoBERTa trained by the team with the dataset author's fine-tuned RemBERT checkpoint. A word/character TF-IDF + linear SVM provides the lexical baseline.
 
-## Recorded primary result
+## Previous E2 results (historical)
 
 | Method | Test macro-F1 |
 |---|---:|
@@ -47,6 +47,19 @@ The ZIP excludes model weights, raw data, API tokens, per-review test labels/pre
 | E5: four-model search, previous incumbent retained | 0.817269 |
 
 The 30k history was recovered from earlier Colab screenshot evidence; values shown are transcribed, not new measurements. Other tables are from the student's archived CSV/JSON. The first one-epoch pilot reached raw validation 0.7535 and adjusted 0.7612 (reported rounded); it was superseded by the 3-epoch E1 experiment. Later tests were not used to select a different main winner. Additional validation experiments were exploratory after viewing the primary test, requiring an independent test for confirmation.
+
+## Final E7 Results
+
+- Test Macro-F1: **0.827207**
+- Accuracy: **0.945261**
+- Validation Macro-F1: **0.826293**
+- Neutral F1: **0.5645**
+
+Final ensemble: RemBERT (50%), XLM-RoBERTa (10%),
+mDeBERTa (40%).
+
+See [E6/E7 experiments](README_E6_E7.md)
+for full results and reproducibility instructions.
 
 ## References
 - Yeshpanov (2026), [100,000+ Movie Reviews from Kazakhstan](https://aclanthology.org/2026.nlp4dh-1.4/), NLP4DH, doi:10.18653/v1/2026.nlp4dh-1.4.
