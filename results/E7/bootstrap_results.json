@@ -1,0 +1,8 @@
+{
+  "movies": 495,
+  "bootstrap_iterations": 5000,
+  "delta_macro_f1": 0.0030443792988527063,
+  "ci_95_lower": -0.006600683815148642,
+  "ci_95_upper": 0.012553614593406872,
+  "significant_improvement": false
+}

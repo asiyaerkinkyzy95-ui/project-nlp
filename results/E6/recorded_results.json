@@ -1,0 +1,43 @@
+{
+  "source": "Recorded outputs from supplied E6 notebook; no E6 test evaluation",
+  "training": {
+    "seed": 42,
+    "epochs": 1,
+    "train_rows": 80009,
+    "batch_size": 8,
+    "gradient_accumulation": 4,
+    "max_length": 256,
+    "lr": 5e-06,
+    "trainable_last_layers": 12,
+    "loss": 0.09834218414645986,
+    "val_macro_f1": 0.8103788049729204,
+    "neutral_f1_rounded": 0.5246
+  },
+  "initial_search": {
+    "val_macro_f1": 0.8132125823210181,
+    "weights": {
+      "RemBERT": 0.25446862466991943,
+      "XLM_weighted": 0.36309746825104877,
+      "RemBERT_weighted_E6": 0.3824339070790318
+    },
+    "bias": [
+      0.9640990740319251,
+      0.5697236459177604,
+      0.0
+    ]
+  },
+  "controlled_grid": {
+    "val_macro_f1": 0.8168829533393721,
+    "weights": {
+      "RemBERT": 0.6,
+      "XLM_weighted": 0.4,
+      "RemBERT_weighted_E6": 0.0
+    },
+    "bias": [
+      0.10592749312799493,
+      0.37274648574581865,
+      0.0
+    ]
+  },
+  "selected_final": false
+}
